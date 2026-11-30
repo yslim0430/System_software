@@ -1,0 +1,15 @@
+COPY    START   1000
+FIRST   STL     RETADR
+CLOOP   +JSUB   RDREC
+        LDA     LENGTH
+        COMP    ZERO
+        JEQ     ENDFIL
+        BASE    LENGTH
+        +LDA    LENGTH
+        +STA    BUFFER,X
+ENDFIL  RSUB
+RETADR  RESW    1
+LENGTH  RESW    1
+ZERO    WORD    0
+BUFFER  RESB    4096
+        END     FIRST
