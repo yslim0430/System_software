@@ -28,12 +28,12 @@ Line | Label     | Opcode | Operand        | LOC  | ObjectCode
    7 |           | BASE   | LENGTH         | 1010 |           
    8 |           | +LDA   | LENGTH         | 1010 | 0310101E  
    9 |           | +STA   | BUFFER,X       | 1014 | 0F901024  
-  10 | ENDFIL    | RSUB   |                | 1018 | 4F0000    
-  11 | RETADR    | RESW   | 1              | 101B |           
-  12 | LENGTH    | RESW   | 1              | 101E |           
-  13 | ZERO      | WORD   | 0              | 1021 | 000000    
-  14 | BUFFER    | RESB   | 4096           | 1024 |           
-  15 |           | END    | FIRST          | 2024 |           
+   10 | ENDFIL    | RSUB   |                | 1018 | 4F0000    
+   11 | RETADR    | RESW   | 1              | 101B |           
+   12 | LENGTH    | RESW   | 1              | 101E |           
+   13 | ZERO      | WORD   | 0              | 1021 | 000000    
+   14 | BUFFER    | RESB   | 4096           | 1024 |           
+   15 |           | END    | FIRST          | 2024 |           
 ===============================================================
 
 === OBJECT PROGRAM ===
@@ -42,4 +42,5 @@ T^001000^1B^1720184B1000000320142B20143320080310101E0F9010244F0000
 T^001021^03^000000
 M^001004^05^+RDREC
 E^001000
+
 
